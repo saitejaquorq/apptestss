@@ -7,7 +7,26 @@ _No routes found._
 <!-- sdlc:auto:end endpoints -->
 
 <!-- sdlc:auto:start drift -->
-_Code matches the designed API._
+**Designed but missing:**
+
+- DELETE /sites/{id}
+- GET /docs/search
+- GET /script.js
+- GET /sites
+- GET /sites/{id}
+- GET /sites/{id}/breakdowns
+- GET /sites/{id}/charts
+- GET /sites/{id}/realtime/events
+- GET /sites/{id}/realtime/visitors
+- POST /auth/login
+- POST /auth/logout
+- POST /auth/password-reset/confirm
+- POST /auth/password-reset/request
+- POST /auth/resend-verification
+- POST /auth/signup
+- POST /auth/verify-email
+- POST /collect
+- POST /sites
 <!-- sdlc:auto:end drift -->
 
 <!-- sdlc:auto:start source -->
